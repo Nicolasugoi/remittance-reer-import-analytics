@@ -1,0 +1,24 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Raw source snapshots (kept local; see docs/DATA_SOURCES.md)
+data/raw/*
+!data/raw/.gitkeep
+
+# Generated outputs and Stata logs
+outputs/*
+!outputs/.gitkeep
+*.smcl
+*.log
+*.dta
+
+# Local thesis manuscripts and drafts
+*.docx
+*.pdf
+*.zip
+.DS_Store
+Thumbs.db

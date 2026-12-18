@@ -1,0 +1,9 @@
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.15.3
+statsmodels==0.14.6
+linearmodels==7.1
+pydynpd==0.2.2
+tabulate==0.10.0
+pytest==9.2.0
+matplotlib==3.11.2
