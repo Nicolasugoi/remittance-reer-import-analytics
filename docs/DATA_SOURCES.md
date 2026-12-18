@@ -19,4 +19,4 @@ The panel covers 220 current and historical economies and territories across 200
 - Sixty suspect Venezuela control cells across 2000 to 2011 were set to missing in the main REER equation while preserving an as-supplied check.
 - Exact calendar lags are used throughout: a gap in a country's timeline never becomes a one-year lag.
 - Vietnam's WDI private bank credit series is missing in 2023 and 2024. The credit-augmented import model keeps exact keys (Vietnam through 2022), while a no-credit sensitivity restores Vietnam's 2023 and 2024 observations separately.
-- `data/final.csv` is the cleaned analytical panel used in the final Stata 17 estimates (`stata/run_thesis.do`). Raw third-party source files are excluded from this repository and remain subject to their respective provider terms.
+- `data/final.csv` is the cleaned analytical panel used in the final Stata 17 estimates (`stata/run_analysis.do`). Raw third-party source files are excluded from this repository and remain subject to their respective provider terms.

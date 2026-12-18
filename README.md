@@ -2,7 +2,7 @@
 
 [English](README.md) | [Tiếng Việt](README_VIE.md)
 
-Panel data analysis from my undergraduate graduation thesis in International Economics at Foreign Trade University (2026). The study tests whether inward remittances (as a share of GDP) increase merchandise import volume through real effective exchange rate (REER) appreciation across 130+ economies from 2005 to 2024.
+Cross-country panel data study (2026) testing whether inward remittances (as a share of GDP) increase merchandise import volume through real effective exchange rate (REER) appreciation across 130+ economies from 2005 to 2024.
 
 Read the full portfolio case study on [Notion](https://app.notion.com/p/416c7c48c666815e890ac960203165f1).
 
@@ -19,18 +19,18 @@ Read the full portfolio case study on [Notion](https://app.notion.com/p/416c7c48
 
 ## Repository contents
 
-This is a lightweight public showcase package with the cleaned analytical dataset, source notes, figures, and core estimation scripts. Raw third-party snapshots and the full thesis manuscript are excluded (blocked via `.gitignore`):
+This is a lightweight public showcase package with the cleaned analytical dataset, source notes, figures, and core estimation scripts. Raw third-party snapshots and the full research write-up are excluded (blocked via `.gitignore`):
 
 - `data/final.csv`: Cleaned country-year panel (5,500 potential rows across 220 economies, 2000 to 2024) with sample flags (`sample_q`, `sample_m`, `sample_common`).
 - `data/bootstrap_plan.csv`: Fixed resampling schedule for the 999 paired country-cluster bootstrap draws.
 - `docs/DATA_SOURCES.md`: Source catalogue and measurement decisions.
-- `stata/run_thesis.do`: Stata 17 replication script covering diagnostics, country and year fixed effects, exchange-rate decomposition, bootstrap inference, robustness checks, and dynamic panel diagnostics.
+- `stata/run_analysis.do`: Stata 17 replication script covering diagnostics, country and year fixed effects, exchange-rate decomposition, bootstrap inference, robustness checks, and dynamic panel diagnostics.
 - `python/`: Core Python scripts (`clean.py`, `estimators.py`, `bootstrap.py`, `plot_results.py`) used for panel validation, cross-checking, and chart generation.
 - `figures/`: Saved figures used in the portfolio case study.
 
 ## Reproduction
 
-In Stata 17, run `stata/run_thesis.do` from the repository root (the script checks for required SSC packages `xttest3`, `xtserial`, `xtcd2`, `xtscc`, and `xtabond2` and reads `data/final.csv` and `data/bootstrap_plan.csv`).
+In Stata 17, run `stata/run_analysis.do` from the repository root (the script checks for required SSC packages `xttest3`, `xtserial`, `xtcd2`, `xtscc`, and `xtabond2` and reads `data/final.csv` and `data/bootstrap_plan.csv`).
 
 For the Python modules, install dependencies from `python/requirements.txt`:
 

@@ -16,7 +16,7 @@ outputs/*
 *.log
 *.dta
 
-# Local thesis manuscripts and drafts
+# Local research manuscripts and drafts
 *.docx
 *.pdf
 *.zip

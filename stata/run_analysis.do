@@ -1,4 +1,4 @@
-* Chuong trinh uoc luong Stata 17 - KLTN Kieu hoi, REER va Nhap khau hang hoa
+* Chuong trinh uoc luong Stata 17 - Kieu hoi, REER va Nhap khau hang hoa
 version 17
 clear all
 capture restore, not
